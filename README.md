@@ -159,6 +159,5 @@ Returns the article title, Markdown, writing mode, web evidence, image suggestio
 - **Tavily** — optional current web research.
 - **Vercel** — deploys the frontend and Python API together.
 
-## Notes
-
-The generated draft is a starting point. Review factual claims and citations before publishing. Image suggestions are represented as notes in the Markdown response; image files are not created or persisted by the Vercel deployment.\n
+---
+[![Architecture diagram of darshk18/inkforge](https://gitdiagram.com/darshk18/inkforge/diagram.png)](https://gitdiagram.com/darshk18/inkforge?utm_source=readme&utm_medium=picture)
